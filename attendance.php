@@ -9,7 +9,7 @@ $users = $database->select("users", [
 
 //Check if we have a year passed in through a get variable, otherwise use the current year
 if (isset($_GET['year'])) {
-    $current_year = int($_GET['year']);
+    $current_year = (int) $_GET['year'];
 } else {
     $current_year = date('Y');
 }
